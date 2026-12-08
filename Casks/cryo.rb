@@ -1,6 +1,6 @@
 cask "cryo" do
-  version "0.1.9"
-  sha256 "412afc5860a7327fa6a8c11a6358020187f005f736085ed096d951dd0efdd917"
+  version "0.1.10"
+  sha256 "1dfca5ba6a132b3501c484da885ed62cb47fb0205949e79acdfb10cd0a8be7cf"
 
   url "https://github.com/CyberIce2077/cryo/releases/download/v#{version}/Cryo-#{version}.zip"
   name "Cryo"
